@@ -1,0 +1,14 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+
+# User settings
+*.user
+*.suo
+
+# Environment files
+appsettings.Development.json
+
+# Logs
+*.log

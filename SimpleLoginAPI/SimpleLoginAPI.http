@@ -1,0 +1,6 @@
+@SimpleLoginAPI_HostAddress = http://localhost:5149
+
+GET {{SimpleLoginAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
